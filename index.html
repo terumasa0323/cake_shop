@@ -1,0 +1,112 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>ハッピーケーキ</title>
+<style>
+    body {
+        background-color: #ffc0cb; /* 背景色 */
+        font-family: sans-serif; /* style.cssは分けるのめんどくさかった。 */
+    }
+    .header {
+        text-align: center;
+        padding: 20px;
+    }
+    .header img {
+        max-width: 200px; /* ロゴ画像の最大幅 */
+    }
+    h1 {
+        color: #800000; /* タイトルの文字色 */
+        text-align: center;
+    }
+    .container {
+        width: 90%;
+        max-width: 1200px; /* 最大幅を設定 */
+        margin: 0 auto; /* 中央に配置 */
+        overflow: hidden; /* floatの回り込みを解除 */
+    }
+    .cake-item {
+        background-color: #ffffff;
+        border: 2px solid #800000;
+        border-radius: 10px;
+        width: 30%; /* 横に3つ並べる幅 */
+        float: left;
+        margin: 1.6%;
+        padding: 15px;
+        box-sizing: border-box; /* paddingとborderを幅に含める */
+        text-align: center;
+    }
+    .cake-item img {
+        width: 100%; /* 親要素の幅いっぱい表示 */
+        height: 200px; /* 高さを固定 */
+        object-fit: cover; /* 画像の比率を保ったままトリミング */
+        border-radius: 5px;
+    }
+    .cake-item h2 {
+        font-size: 1.2em;
+        color: #800000;
+        margin-top: 10px;
+    }
+    .cake-item p {
+        font-size: 0.9em;
+        text-align: left;
+        height: 60px; /* 説明文の高さをある程度固定 */
+    }
+    .price {
+        font-weight: bold;
+        font-size: 1.1em;
+        color: #d14d72;
+    }
+    .footer {
+        text-align: center;
+        margin-top: 30px;
+    }
+    .footer img {
+        max-width: 500px;
+        border-radius: 10px;
+    }
+</style>
+</head>
+
+<body>
+
+    <div class="header">
+        <img src="images/logo.png" alt="ハッピーケーキ ロゴ">
+    </div>
+
+    <h1>🍰 Our Happy Cakes 🍰</h1>
+
+    <div class="container">
+        <div class="cake-item">
+            <img src="images/cake01.jpg" alt="ケーキ1">
+            <h2>いちごのショートケーキ</h2>
+            <p>ふわふわのスポンジに、新鮮ないちごと特製の生クリームをたっぷり使いました。</p>
+            <p class="price">¥550</p>
+        </div>
+        <div class="cake-item">
+            <img src="images/cake02.jpg" alt="ケーキ2">
+            <h2>濃厚チョコレートケーキ</h2>
+            <p>ビターチョコレートを使用した、甘さ控えめの大人な味わいのケーキです。</p>
+            <p class="price">¥580</p>
+        </div>
+        <div class="cake-item">
+            <img src="images/cake03.jpg" alt="ケーキ3">
+            <h2>和栗のモンブラン</h2>
+            <p>国産の和栗を贅沢に使用した、風味豊かなモンブランです。土台はサクッと焼き上げたメレンゲ。</p>
+            <p class="price">¥620</p>
+        </div>
+        <div class="cake-item">
+            <img src="images/cake04.jpg" alt="ケーキ4">
+            <h2>ベイクドチーズケーキ</h2>
+            <p>クリームチーズをたっぷり使い、じっくりと焼き上げた、濃厚でクリーミーな一品です。</p>
+            <p class="price">¥500</p>
+        </div>
+    </div>
+
+    <div class="footer">
+        <h2>お店の紹介</h2>
+        <img src="images/shop.jpg" alt="お店の外観">
+    </div>
+
+</body>
+</html>
